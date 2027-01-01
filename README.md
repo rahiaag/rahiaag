@@ -103,7 +103,7 @@ I enjoy solving algorithmic problems to improve my coding skills.
 
 ## Quote
 
-> "Men are Brave" – Batman
+> "Amor Fati" – Batman
 
 ---
 <div style="display: flex; justify-content: space-between; align-items: flex-start;">
